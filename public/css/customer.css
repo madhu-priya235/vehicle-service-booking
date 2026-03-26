@@ -1,0 +1,5 @@
+/* Customer specific styles */
+#availableCenters{max-width:420px}
+#startBookingBtn{background:#2e7d32;color:#fff;border:none;border-radius:4px;padding:8px 12px}
+#startBookingBtn:hover{opacity:0.95}
+#centersList .centerCard{display:flex;justify-content:space-between;align-items:center}

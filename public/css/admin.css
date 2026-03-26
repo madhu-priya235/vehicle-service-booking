@@ -1,0 +1,6 @@
+/* Admin specific styles */
+#users .user{padding:6px;border-bottom:1px solid #eee}
+#pendingCenters .centerCard{background:#fff}
+#addCenterForm .form-row input, #addCenterForm .form-row select{width:100%}
+#createCenterBtn{background:#1976d2;color:#fff;border:none;border-radius:4px;padding:8px 12px}
+#createCenterBtn:hover{opacity:0.95}

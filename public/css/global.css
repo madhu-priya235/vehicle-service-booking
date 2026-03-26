@@ -1,0 +1,11 @@
+/* Global styles for the app (moved from styles.css) */
+body{font-family: Arial, Helvetica, sans-serif;background:#f7f7f7;color:#222}
+.container{max-width:900px;margin:20px auto;background:#fff;padding:20px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+input,select,button{margin:6px 4px;padding:8px}
+.centerCard{border:1px solid #ddd;padding:10px;margin:8px;border-radius:4px}
+.booking{border:1px dashed #ccc;padding:8px;margin:6px}
+.hidden{display:none}
+.form{margin:8px 0;padding:8px;border:1px solid #eee;background:#fafafa;border-radius:4px}
+.form-row{display:flex;flex-direction:column;margin-bottom:8px}
+.form-row label{font-weight:600;margin-bottom:4px}
+.form-row input, .form-row select{max-width:400px}

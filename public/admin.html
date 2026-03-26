@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/admin.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Admin Dashboard</h1>
+      <div>
+        <a href="/">Home</a>
+        <span id="who"></span>
+        <button id="logout">Logout</button>
+      </div>
+      <h3>All Users</h3>
+      <div id="users"></div>
+
+      <h3>All Bookings</h3>
+      <div id="allBookings"></div>
+      <h3>Pending Centers</h3>
+      <div id="pendingCenters"></div>
+
+      <h3>Add New Garage / Center</h3>
+      <form id="addCenterForm" name="addCenterForm" method="post" action="#" class="form">
+        <div class="form-row">
+          <label for="center_name">Name</label>
+          <input id="center_name" name="name" required />
+        </div>
+        <div class="form-row">
+          <label for="center_address">Address</label>
+          <input id="center_address" name="address" />
+        </div>
+        <div class="form-row">
+          <label for="center_contact">Contact</label>
+          <input id="center_contact" name="contact" />
+        </div>
+        <div class="form-row">
+          <label for="center_services">Service Types (comma separated)</label>
+          <input id="center_services" name="serviceTypes" placeholder="Oil Change, Washing" />
+        </div>
+        <div class="form-row">
+          <label for="center_slots">Available Slots (comma separated)</label>
+          <input id="center_slots" name="availableSlots" placeholder="09:00,10:00,14:00" />
+        </div>
+        <div class="form-row">
+          <button id="createCenterBtn" type="submit">Create Center</button>
+        </div>
+      </form>
+
+      <h3>Feedback</h3>
+      <div id="allFeedback"></div>
+    </div>
+    <script src="/admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+body{font-family: Arial, Helvetica, sans-serif;background:#f7f7f7;color:#222}
+.container{max-width:900px;margin:20px auto;background:#fff;padding:20px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+input,select,button{margin:6px 4px;padding:8px}
+.centerCard{border:1px solid #ddd;padding:10px;margin:8px;border-radius:4px}
+.booking{border:1px dashed #ccc;padding:8px;margin:6px}

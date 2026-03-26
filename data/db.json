@@ -1,0 +1,137 @@
+{
+  "users": [
+    {
+      "id": "admin1",
+      "name": "Admin",
+      "email": "admin@dev",
+      "password": "$2a$08$/UFt4zxAA3/Be3pBGzS.xek/gFVH4MpGI9LNYKT4znTV3/cP02yv.",
+      "role": "admin",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "owner1",
+      "name": "Owner One",
+      "email": "owner1@garage",
+      "password": "$2a$08$uNbeQ9zAO9uKyw72NQfJ9eSKgzk6Alc/hrDEEn3OgRC0nieeO8zBW",
+      "role": "garage",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "owner2",
+      "name": "Owner Two",
+      "email": "owner2@garage",
+      "password": "$2a$08$11eKLpaN2f7G4IaaBbojpulzvMV5Rsqu5LLSK9QnGg4m/7EXzKeVq",
+      "role": "garage",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "cust1",
+      "name": "Customer",
+      "email": "me@customer",
+      "password": "$2a$08$Phu8RqbbvczJt5MSbaRhzuPm8egayZoeTU2a4KX.Bau7vNHlA1kHi",
+      "role": "customer",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "yumHBDakx",
+      "name": "sai",
+      "email": "sai01@gamil.com",
+      "password": "$2a$08$7ARrt2/iCci3m0qfVp73oe78ACPyMn4OZRUokVNEC.WOXNTzTiGbi",
+      "role": "customer",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "sYzuEPn7l",
+      "name": "sai",
+      "email": "sai02@gamil.com",
+      "password": "$2a$08$Zd6dFMY5AC5rEkXqK8G1I.XzNpltANzZne3fGx78VDSVujL3s/Z62",
+      "role": "garage",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "Y-I8G6sen",
+      "name": "pandu",
+      "email": "pandu@gmail.com",
+      "password": "$2a$08$haKxEzqVwoN0UmVQEgsw0uA4rkzKNROYSywt9No4/5RNACND1cgSy",
+      "role": "garage",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "kl-SRPe2M",
+      "name": "sai",
+      "email": "sai01@gmail.com",
+      "password": "$2a$08$ZLogfnX6Wf8CDg6sUHWjhe3Jao48vWeFDeKz6l3DfkmcaSuMoihrq",
+      "role": "garage",
+      "contact": "",
+      "location": ""
+    },
+    {
+      "id": "yhewDZUGh",
+      "name": "sai",
+      "email": "sai02@gmail.com",
+      "password": "$2a$08$u8qDEAYvM2AbScBekcyRv.wVgjdfkQwaxXL3vmEk6z/sbP6ftv21C",
+      "role": "customer",
+      "contact": "",
+      "location": ""
+    }
+  ],
+  "vehicles": [],
+  "centers": [
+    {
+      "id": "8aQygBq1x",
+      "ownerId": "owner1",
+      "name": "Prime Auto Garage",
+      "address": "123 Main St",
+      "contact": "999111222",
+      "serviceTypes": [
+        "Oil Change",
+        "Full Service",
+        "Washing"
+      ],
+      "priceList": {
+        "Oil Change": 600,
+        "Full Service": 1500,
+        "Washing": 300
+      },
+      "availableSlots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "14:00",
+        "15:00"
+      ],
+      "approved": true
+    },
+    {
+      "id": "DqI-QKoRGM",
+      "ownerId": "owner2",
+      "name": "City Motors",
+      "address": "45 Market Rd",
+      "contact": "999333444",
+      "serviceTypes": [
+        "Oil Change",
+        "Washing"
+      ],
+      "priceList": {
+        "Oil Change": 600,
+        "Washing": 250
+      },
+      "availableSlots": [
+        "09:30",
+        "10:30",
+        "13:00",
+        "16:00"
+      ],
+      "approved": true
+    }
+  ],
+  "bookings": [],
+  "feedback": []
+}
